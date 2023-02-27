@@ -12,7 +12,7 @@ Our stakeholders are:
 - Shikhar Bahl
 
 The goal of the project is to create a hardware agnostic navigation stack that works on both wheeled and quadruped robots, in an indoor environment. The main submodules are:
-- Planning
+- [Planning](Planning/Planning_Intro.md)
 - SLAM
 - Data Management
 - Object Detection

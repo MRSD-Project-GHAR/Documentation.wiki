@@ -1,2 +1,5 @@
-- Planning
+- [Home](Home.md)
+- [Planning](Planning/Planning_Intro.md)
+    - [move_base_flex Architecture](Planning/move_base_flex_Architecture/Introduction.md)
+    - Planning Algorithms
 - SLAM
