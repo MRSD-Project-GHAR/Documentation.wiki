@@ -1,4 +1,4 @@
-# Move Base Flex
+# What is Move Base Flex
 
 Move Base Flex is a navigation stack that is an extension of the Move Base navigation stack, with a lot of great features. The package allows us to easily load/unload planners and controllers on the fly, and even run multiple planning algorithms concurrently. The code base is highly flexible and modular, which makes it perfect for our application. 
 
